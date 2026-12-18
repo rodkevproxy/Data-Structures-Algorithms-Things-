@@ -16,7 +16,4 @@ int[] mergeSort(int[] arr, int s, int e){
     return arr
 }
 
-#Need to check the understanding
-# This problem lands on two branch recursion  
-# 
 
