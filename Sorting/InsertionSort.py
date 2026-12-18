@@ -27,6 +27,9 @@ class Soution:
                 res.append(pairs[:]) #This is how i can clone lists in python  
         return res
 
+# Need to go over the basic videos of insertion sort and merge sort again 
+
+
 
 
 
