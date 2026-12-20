@@ -13,7 +13,7 @@ for i in arr:
     j -= 1 
     # Stable vs unstable 
 
-# NeetCode problem, insertion sort using key word lists 
+# NeetCode problem, insertion sort using key word lists.
 
 class Soution:
     def insertionSort(self, pairs: List[Pair]) -> List[List[Pair]]:
