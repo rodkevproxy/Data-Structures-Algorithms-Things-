@@ -3,7 +3,7 @@
 # or more or less 
 
 
-# Base code for mergesort
+# Base code for mergesort, pointers need to be added to the final code implementation 
 int[] mergeSort(int[] arr, int s, int e){
     if (e - s + 1 <= 1)
         return arr
